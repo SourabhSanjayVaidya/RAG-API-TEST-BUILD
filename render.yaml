@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: netsuite-rag-api
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    envVars:
+      - key: RAG_API_URL
+        value: http://144.24.122.250:9000/api/chat/69dc9528052825e688280fb3/version/69dc9528052825e688280fb2
+      - key: USER_ID
+        value: 69609e0c15a8acd0defea048
